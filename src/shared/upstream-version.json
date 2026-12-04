@@ -1,8 +1,8 @@
 {
   "upstream_repo": "great99mm/embyproxcent",
-  "upstream_sha": "ddda72c8a8dd5e0df48687d5f3fca40e2e20e189",
-  "upstream_short_sha": "ddda72c",
-  "upstream_message": "feat: 自动识别面板与网关部署仓库，免手动填写即可检查与在线升级",
-  "upstream_date": "2026-12-04T09:04:30+08:00",
-  "synced_at": "2026-12-04T01:04:33Z"
+  "upstream_sha": "34d63a6817f45cb9222081f4a2c984220ff5fa32",
+  "upstream_short_sha": "34d63a6",
+  "upstream_message": "feat: 面板品牌更名为 Emby Proxy Center，并支持按源站限定可用推流机范围",
+  "upstream_date": "2026-12-04T09:32:42+08:00",
+  "synced_at": "2026-12-04T01:32:44Z"
 }
